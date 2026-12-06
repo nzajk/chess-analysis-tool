@@ -1,0 +1,19 @@
+# Local configuration (contains secrets)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Build / data
+build/
+dist/
+data/
+.cache/
+compile_commands.json
+
+# OS
+.DS_Store

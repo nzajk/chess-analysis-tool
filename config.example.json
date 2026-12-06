@@ -1,0 +1,28 @@
+{
+  "chesscom": {
+    "username": "your_chesscom_username",
+    "user_agent": "chess-analysis/0.1 (contact: you@example.com)",
+    "timeout_seconds": 15,
+    "max_retries": 3
+  },
+  "fetch": {
+    "game_count": 50,
+    "time_classes": ["rapid", "blitz"],
+    "rated_only": true,
+    "standard_only": true
+  },
+  "llm": {
+    "provider": "anthropic",
+    "api_key": "",
+    "model": "claude-sonnet-5-5"
+  },
+  "engine": {
+    "stockfish_path": "/opt/homebrew/bin/stockfish",
+    "depth": 18,
+    "threads": 2,
+    "hash_mb": 256
+  },
+  "storage": {
+    "database_path": "data/chess_analysis.db"
+  }
+}
